@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="OrderManager.Api/OrderManager.Api.csproj" />
+  <Project Path="OrderManager.Application/OrderManager.Application.csproj" />
+  <Project Path="OrderManager.Domain/OrderManager.Domain.csproj" />
+  <Project Path="OrderManager.Infrastructure/OrderManager.Infrastructure.csproj" />
+  <Project Path="OrderManager.Tests/OrderManager.Tests.csproj" />
+</Solution>

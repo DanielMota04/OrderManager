@@ -17,8 +17,12 @@
   </ItemGroup>
 
   <ItemGroup>
+    <Folder Include="DTOs\" />
     <Folder Include="Errors\" />
-    <Folder Include="UseCases\" />
+    <Folder Include="Interfaces\Services\" />
+    <Folder Include="Mappers\" />
+    <Folder Include="Services\" />
+    <Folder Include="Validators\" />
   </ItemGroup>
 
 </Project>

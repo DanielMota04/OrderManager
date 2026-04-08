@@ -14,7 +14,7 @@ namespace OrderManager.Domain.Entities
             if (string.IsNullOrWhiteSpace(name))
                 throw new DomainException("O produto deve ter um nome.");
             if (price <= 0)
-                throw new DomainException("O valor do produto deve ser maior que zero.");
+                throw new DomainException("O preço do produto deve ser maior que zero.");
 
             return new Product
             {
@@ -23,6 +23,24 @@ namespace OrderManager.Domain.Entities
                 CreatedAt = DateTime.UtcNow
             };
 
+        }
+
+        public void UpdatePrice(decimal newPrice)
+        {
+            if (newPrice <= 0)
+                throw new DomainException("O preço do produto deve ser maior que zero.");
+
+            Price = newPrice;
+            UpdatedAt = DateTime.UtcNow;
+        }
+
+        public void UpdateName(string newName)
+        {
+            if (string.IsNullOrWhiteSpace(newName))
+                throw new DomainException("O produto deve ter um nome.");
+
+            Name = newName;
+            UpdatedAt = DateTime.UtcNow;
         }
     }
 }

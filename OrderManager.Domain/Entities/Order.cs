@@ -22,7 +22,7 @@ namespace OrderManager.Domain.Entities
 
             return new Order
             {
-                BuyerID = buyer.Id,
+                BuyerId = buyer.Id,
                 Buyer = buyer,
                 Status = OrderStatus.Iniciado,
                 Items = items,
@@ -65,5 +65,6 @@ namespace OrderManager.Domain.Entities
             Status = OrderStatus.Enviado;
             UpdatedAt = DateTime.UtcNow;
         }
+        public decimal Total => Items.Sum(i => i.UnitPrice * i.Quantity);
     }
 }

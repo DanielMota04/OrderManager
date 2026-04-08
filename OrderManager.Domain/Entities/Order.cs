@@ -34,6 +34,10 @@ namespace OrderManager.Domain.Entities
         {
             if (!Status.Equals(OrderStatus.Iniciado))
                 throw new DomainException("O pedido atual não pode ser atualizado.");
+
+            if (items is null || items.Count <= 0)
+                throw new DomainException("Um pedido deve possuir pelo menos um item.");
+
             Items = items;
             UpdatedAt = DateTime.UtcNow;
         }

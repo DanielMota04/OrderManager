@@ -17,7 +17,6 @@
   </ItemGroup>
 
   <ItemGroup>
-    <Folder Include="Errors\" />
     <Folder Include="Interfaces\Services\" />
     <Folder Include="Mappers\" />
     <Folder Include="Services\" />

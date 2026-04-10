@@ -1,10 +1,8 @@
+using OrderManager.Api.Endpoints;
 using OrderManager.Application;
 using OrderManager.Infrastructure;
 
 var builder = WebApplication.CreateBuilder(args);
-
-
-builder.Services.AddControllers();
 
 builder.Services.AddApplication();
 builder.Services.AddInfrastructure(builder.Configuration);
@@ -22,8 +20,6 @@ if (app.Environment.IsDevelopment())
 
 app.UseHttpsRedirection();
 
-app.UseAuthorization();
-
-app.MapControllers();
+app.MapBuyerEndpoints();
 
 app.Run();

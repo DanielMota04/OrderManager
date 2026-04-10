@@ -22,9 +22,4 @@
     <ProjectReference Include="..\OrderManager.Infrastructure\OrderManager.Infrastructure.csproj" />
   </ItemGroup>
 
-  <ItemGroup>
-    <Folder Include="Endpoints\" />
-    <Folder Include="Extensions\" />
-  </ItemGroup>
-
 </Project>

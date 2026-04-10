@@ -12,5 +12,7 @@ namespace OrderManager.Application.Interfaces.Services
         Task<Result<OrderResponseDTO>> CreateAsync(CreateOrderRequestDTO request, CancellationToken cancellationToken = default);
         Task<Result<OrderResponseDTO>> UpdateAsync(long id, UpdateOrderRequestDTO request, CancellationToken cancellationToken = default);
         Task<Result> CancelAsync(long id, CancellationToken cancellationToken = default);
+        Task<Result> ProcessAsync(long id, CancellationToken cancellationToken = default);
+        Task<Result> ShipAsync(long id, CancellationToken cancellationToken = default);
     }
 }

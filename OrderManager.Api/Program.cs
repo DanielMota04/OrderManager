@@ -22,5 +22,6 @@ app.UseHttpsRedirection();
 
 app.MapBuyerEndpoints();
 app.MapProductEndpoints();
+app.MapOrderEndpoints();
 
 app.Run();

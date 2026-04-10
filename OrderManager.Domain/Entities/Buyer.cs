@@ -4,8 +4,8 @@ namespace OrderManager.Domain.Entities
 {
     public class Buyer : BaseEntity
     {
-        public string Name { get; private set; }
-        public string Email { get; private set; }
+        public string Name { get; private set; } = null!;
+        public string Email { get; private set; } = null!;
 
         private Buyer() { }
 

@@ -6,7 +6,7 @@ namespace OrderManager.Domain.Entities
     public class Order : BaseEntity
     {
         public long BuyerId { get; private set; }
-        public Buyer Buyer { get; private set; }
+        public Buyer Buyer { get; private set; } = null!;
         public OrderStatus Status { get; private set; }
         public ICollection<OrderItem> Items { get; private set; } = new List<OrderItem>();
 
